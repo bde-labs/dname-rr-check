@@ -1,0 +1,1 @@
+DNAME *._-a.sample.test.

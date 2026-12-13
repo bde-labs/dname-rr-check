@@ -1,0 +1,1 @@
+DNAME a\256.sample.test.

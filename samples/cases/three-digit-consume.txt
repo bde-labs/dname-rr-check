@@ -1,0 +1,1 @@
+DNAME a\0660.sample.test.
