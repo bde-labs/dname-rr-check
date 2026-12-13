@@ -1,0 +1,482 @@
+[
+  {
+    "name": "clean-type",
+    "exit": 0,
+    "stdout": "name: target.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "failing-sample",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "clean-bare",
+    "exit": 0,
+    "stdout": "name: target.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "clean-no-lf",
+    "exit": 0,
+    "stdout": "name: target.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "lowercase-type",
+    "exit": 0,
+    "stdout": "name: target.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "mixed-case-type",
+    "exit": 0,
+    "stdout": "name: target.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "leading-spaces",
+    "exit": 0,
+    "stdout": "name: target.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "trailing-tab",
+    "exit": 0,
+    "stdout": "name: target.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "root-with-type",
+    "exit": 0,
+    "stdout": "name: .\n",
+    "stderr": ""
+  },
+  {
+    "name": "root-bare",
+    "exit": 0,
+    "stdout": "name: .\n",
+    "stderr": ""
+  },
+  {
+    "name": "root-quoted",
+    "exit": 0,
+    "stdout": "name: .\n",
+    "stderr": ""
+  },
+  {
+    "name": "at-sign",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "at-bare",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "at-escaped",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "at-quoted",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "at-label",
+    "exit": 0,
+    "stdout": "name: \\064.\n",
+    "stderr": ""
+  },
+  {
+    "name": "empty",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "only-lf",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "spaces-only",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "type-only",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "two-targets",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "type-and-two",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-lone",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-cname",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "cname-semi",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-rp",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-before-shape",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-before-escape",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "paren",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "semicolon",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "escaped-paren",
+    "exit": 0,
+    "stdout": "name: a\\040.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escaped-semi",
+    "exit": 0,
+    "stdout": "name: a\\059.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "unclosed-quote",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "glued-quote",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-clean",
+    "exit": 0,
+    "stdout": "name: target.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-space",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-semi",
+    "exit": 0,
+    "stdout": "name: a\\059.\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-paren",
+    "exit": 0,
+    "stdout": "name: a\\040.\n",
+    "stderr": ""
+  },
+  {
+    "name": "two-lfs",
+    "exit": 1,
+    "stdout": "error extra-line\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-escape-256",
+    "exit": 1,
+    "stdout": "error bad-escape\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-escape-short",
+    "exit": 1,
+    "stdout": "error bad-escape\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-escape-two",
+    "exit": 1,
+    "stdout": "error bad-escape\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-escape-999",
+    "exit": 1,
+    "stdout": "error bad-escape\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-escape-tail",
+    "exit": 1,
+    "stdout": "error bad-escape\n",
+    "stderr": ""
+  },
+  {
+    "name": "escape-before-length",
+    "exit": 1,
+    "stdout": "error bad-escape\n",
+    "stderr": ""
+  },
+  {
+    "name": "three-digit-consume",
+    "exit": 0,
+    "stdout": "name: aB0.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "octet-008",
+    "exit": 0,
+    "stdout": "name: \\008.\n",
+    "stderr": ""
+  },
+  {
+    "name": "octet-000",
+    "exit": 0,
+    "stdout": "name: a\\000.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "octet-255",
+    "exit": 0,
+    "stdout": "name: a\\255.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "decimal-letter",
+    "exit": 0,
+    "stdout": "name: A.\n",
+    "stderr": ""
+  },
+  {
+    "name": "literal-dot-label",
+    "exit": 0,
+    "stdout": "name: \\046.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escaped-dot-relative",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "dot-in-label",
+    "exit": 0,
+    "stdout": "name: foo\\046bar.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "dot-dot",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "trailing-two-dots",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "leading-dot",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "just-two-dots",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "label-63",
+    "exit": 0,
+    "stdout": "name: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "label-64",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "wire-255",
+    "exit": 0,
+    "stdout": "name: a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.\n",
+    "stderr": ""
+  },
+  {
+    "name": "wire-256",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "space-escape",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "space-backslash",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "star-underscore",
+    "exit": 0,
+    "stdout": "name: \\042._-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "case-preserved",
+    "exit": 0,
+    "stdout": "name: Target.Sample.TEST.\n",
+    "stderr": ""
+  },
+  {
+    "name": "dname-dot-target",
+    "exit": 0,
+    "stdout": "name: DNAME.\n",
+    "stderr": ""
+  },
+  {
+    "name": "word-dname-only",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "digits-not-type",
+    "exit": 0,
+    "stdout": "name: DNAME1.\n",
+    "stderr": ""
+  },
+  {
+    "name": "digits-relative",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "empty-quotes",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-at-dot",
+    "exit": 0,
+    "stdout": "name: \\064.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escaped-quote-octet",
+    "exit": 0,
+    "stdout": "name: a\\034.\n",
+    "stderr": ""
+  },
+  {
+    "name": "hyphen-label",
+    "exit": 0,
+    "stdout": "name: -_a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "del-octet",
+    "exit": 0,
+    "stdout": "name: \\127.\n",
+    "stderr": ""
+  },
+  {
+    "name": "exact-cap",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "too-large",
+    "exit": 1,
+    "stdout": "error too-large\n",
+    "stderr": ""
+  },
+  {
+    "name": "tab-inside-quotes",
+    "exit": 0,
+    "stdout": "name: a\\009b.\n",
+    "stderr": ""
+  },
+  {
+    "name": "cr-octet",
+    "exit": 0,
+    "stdout": "name: \\013.\n",
+    "stderr": ""
+  },
+  {
+    "name": "lf-octet",
+    "exit": 0,
+    "stdout": "name: \\010.\n",
+    "stderr": ""
+  },
+  {
+    "name": "in-word",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  }
+]
